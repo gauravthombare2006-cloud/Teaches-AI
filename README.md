@@ -39,14 +39,6 @@ The project supports accessible learning and encourages students to develop tech
 - Jotform Knowledge Base
 - Web-based chatbot interface
 
-## Project Screenshots
-
-The Screenshots folder contains images demonstrating:
-
-- [Chatbot homepage](Screenshots/01_Homepage.png)
-- [AI learning roadmap conversation](Screenshots/02_AI_Roadmap.png)
-- [Jotform AI Agent Builder configuration](Screenshots/03_Knowledge_Base.png)
-
 ## Live Application
 
 [Open Teaches.AI Chatbot](https://agent.jotform.com/01a2891dd378700080c45f9f8c2256311e34)
@@ -55,6 +47,14 @@ The Screenshots folder contains images demonstrating:
 
 - [Project report](Documentation/Project_Report.pdf)
 - [Jotform project link](Documentation/JOTFORM_Project_Link.txt)
+
+## Project Screenshots
+
+The Screenshots folder contains images demonstrating:
+
+- [Chatbot homepage](Screenshots/01_Homepage.png)
+- [AI learning roadmap conversation](Screenshots/02_AI_Roadmap.png)
+- [Jotform AI Agent Builder configuration](Screenshots/03_Knowledge_Base.png)
 
 ## Future Scope
 
