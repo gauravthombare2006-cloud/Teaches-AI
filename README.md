@@ -76,3 +76,19 @@ The Screenshots folder contains images demonstrating:
 ---
 
 *This project was developed using Jotform AI. The repository contains project documentation and supporting materials, not Jotform's proprietary source code.*
+## Project Screenshots
+
+### 1. Homepage
+![Homepage](Screenshots/01_Homepage.png)
+
+### 2. AI Learning Roadmap
+![AI Roadmap](Screenshots/02_AI_Roadmap.png)
+
+### 3. Knowledge Base
+![Knowledge Base](Screenshots/03_Knowledge_Base.png)
+
+## Live Project
+[Try Teaches.AI](https://agent.jotform.com/01a2891dd378700080c45f9f8c2256311e34)
+
+## Project Report
+[View Project Report](Documentation/Project_Report.pdf)
