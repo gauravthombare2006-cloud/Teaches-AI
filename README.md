@@ -43,9 +43,9 @@ The project supports accessible learning and encourages students to develop tech
 
 The Screenshots folder contains images demonstrating:
 
-- Chatbot homepage.
-- AI learning roadmap conversation.
-- Jotform AI Agent Builder configuration.
+- [Chatbot homepage](Screenshots/01_Homepage.png)
+- [AI learning roadmap conversation](Screenshots/02_AI_Roadmap.png)
+- [Jotform AI Agent Builder configuration](Screenshots/03_Knowledge_Base.png)
 
 ## Live Application
 
@@ -53,7 +53,8 @@ The Screenshots folder contains images demonstrating:
 
 ## Project Documentation
 
-The complete project report is available in the Documentation folder.
+- [Project report](Documentation/Project_Report.pdf)
+- [Jotform project link](Documentation/JOTFORM_Project_Link.txt)
 
 ## Future Scope
 
